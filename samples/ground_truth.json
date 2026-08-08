@@ -1,0 +1,215 @@
+{
+  "01_clinic_typed.png": {
+    "doctor": "Dr. Ananya Rao",
+    "hospital": "Sunrise Family Clinic",
+    "patient": "Rahul Menon",
+    "date": "2026-08-04",
+    "medications": [
+      {
+        "name": "Metformin",
+        "dosage": "500 mg",
+        "frequency": "1-0-1",
+        "expect_doses_per_day": 2,
+        "expect_days": [],
+        "duration_days": 30
+      },
+      {
+        "name": "Telmisartan",
+        "dosage": "40 mg",
+        "frequency": "OD (morning)",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 30
+      },
+      {
+        "name": "Vitamin D3",
+        "dosage": "60000 IU",
+        "frequency": "once weekly Sunday",
+        "expect_doses_per_day": 1,
+        "expect_days": [
+          6
+        ],
+        "duration_days": 56
+      }
+    ],
+    "trap": "'Review on Monday' must NOT become a dosing day."
+  },
+  "02_hospital_tabular.png": {
+    "doctor": "Dr. Imran Qureshi",
+    "hospital": "Northfield General Hospital",
+    "patient": "Priya Deshmukh",
+    "date": "2026-08-05",
+    "medications": [
+      {
+        "name": "Amoxicillin",
+        "dosage": "500 mg",
+        "frequency": "TDS",
+        "expect_doses_per_day": 3,
+        "expect_days": [],
+        "duration_days": 5
+      },
+      {
+        "name": "Pantoprazole",
+        "dosage": "40 mg",
+        "frequency": "OD",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 10
+      },
+      {
+        "name": "Paracetamol",
+        "dosage": "650 mg",
+        "frequency": "SOS",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": null
+      },
+      {
+        "name": "Betadine gargle",
+        "dosage": "10 ml",
+        "frequency": "BD",
+        "expect_doses_per_day": 2,
+        "expect_days": [],
+        "duration_days": 7
+      }
+    ],
+    "trap": "'Follow up in OPD on Thursday' is not a dosing day. Pantoprazole should read as empty stomach / before food."
+  },
+  "03_handwritten.png": {
+    "doctor": "Dr. S. Krishnan",
+    "hospital": "Greenpark Nursing Home",
+    "patient": "Arjun Nair",
+    "date": "2026-08-06",
+    "medications": [
+      {
+        "name": "Azithromycin",
+        "dosage": "500 mg",
+        "frequency": "1-0-0",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 3
+      },
+      {
+        "name": "Cetirizine",
+        "dosage": "10 mg",
+        "frequency": "0-0-1 HS",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 5
+      },
+      {
+        "name": "Montelukast",
+        "dosage": "10 mg",
+        "frequency": "at bedtime",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 15
+      },
+      {
+        "name": "Paracetamol",
+        "dosage": "650 mg",
+        "frequency": "SOS",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": null
+      }
+    ],
+    "trap": "Handwritten - hardest OCR of the set. 'Review on Friday' is not a dosing day."
+  },
+  "04_paediatric_syrup.png": {
+    "doctor": "Dr. Meera Iyer",
+    "hospital": "Little Steps Child Care",
+    "patient": "Kavya Raman",
+    "date": "2026-08-06",
+    "medications": [
+      {
+        "name": "Amoxicillin syrup",
+        "dosage": "5 ml",
+        "frequency": "every 8 hours",
+        "expect_doses_per_day": 3,
+        "expect_days": [],
+        "duration_days": 7,
+        "expect_times": [
+          "06:00",
+          "14:00",
+          "22:00"
+        ]
+      },
+      {
+        "name": "Paracetamol syrup",
+        "dosage": "5 ml",
+        "frequency": "QID",
+        "expect_doses_per_day": 4,
+        "expect_days": [],
+        "duration_days": 3
+      },
+      {
+        "name": "Saline nasal drops",
+        "dosage": "2 drops",
+        "frequency": "TDS",
+        "expect_doses_per_day": 3,
+        "expect_days": [],
+        "duration_days": 5
+      },
+      {
+        "name": "ORS",
+        "dosage": "1 sachet",
+        "frequency": "as needed",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": null
+      }
+    ],
+    "trap": "'every 8 hours' must space evenly (06:00/14:00/22:00), not use the generic 3x pattern. 'Return on Tuesday' is not a dosing day."
+  },
+  "05_chronic_repeat.png": {
+    "doctor": "Dr. Vikram Sethi",
+    "hospital": "Meridian Heart Institute",
+    "patient": "Sunita Agarwal",
+    "date": "2026-08-02",
+    "medications": [
+      {
+        "name": "Levothyroxine",
+        "dosage": "50 mcg",
+        "frequency": "OD",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": null,
+        "food": "empty stomach"
+      },
+      {
+        "name": "Atorvastatin",
+        "dosage": "20 mg",
+        "frequency": "0-0-1",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 90
+      },
+      {
+        "name": "Metoprolol XL",
+        "dosage": "25 mg",
+        "frequency": "BD",
+        "expect_doses_per_day": 2,
+        "expect_days": [],
+        "duration_days": 90
+      },
+      {
+        "name": "Aspirin",
+        "dosage": "75 mg",
+        "frequency": "OD",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": null
+      },
+      {
+        "name": "Omega-3",
+        "dosage": "1000 mg",
+        "frequency": "OD",
+        "expect_doses_per_day": 1,
+        "expect_days": [],
+        "duration_days": 60
+      }
+    ],
+    "trap": "'continue' means no end date. 'Next appointment: Wednesday' is not a dosing day. 3 months should resolve to ~90 days."
+  }
+}

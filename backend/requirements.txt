@@ -1,0 +1,26 @@
+# ── Google Agent Development Kit (multi-agent core) ──────────
+# [db] pulls SQLAlchemy for the persistent DatabaseSessionService
+google-adk[db]>=2.6.0
+google-genai>=1.0.0
+
+# ── API layer ────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+sqlalchemy>=2.0.36
+python-dotenv>=1.0.1
+
+# ── Documents / OCR ──────────────────────────────────────────
+pymupdf>=1.25.1          # PDF -> image rendering + embedded text (no system deps)
+pillow>=11.0.0
+
+# ── Reminders ────────────────────────────────────────────────
+apscheduler>=3.11.0
+ics>=0.7.2               # .ics export (calendar fallback, works with any calendar app)
+
+# ── Google Calendar ──────────────────────────────────────────
+google-auth>=2.37.0
+google-auth-oauthlib>=1.2.1
+google-api-python-client>=2.157.0
